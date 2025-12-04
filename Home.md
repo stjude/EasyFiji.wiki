@@ -1,8 +1,9 @@
 # Welcome to EasyFiji
 **EasyFiji** is a graphical user interface for fluorescence image display and processing in Fiji.
 <p align="center">
-    <img src="https://github.com/chenli-git/FijiGui/blob/main/media/EasyFiji_layout..png" width="600">
+    <img src="https://raw.githubusercontent.com/chenli-git/FijiGui/main/media/EasyFiji_layout.png" width="600">
 </p>
+
 
 ## Download options:
 * Download via Github:
